@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "nvm": "^0.0.4",
+    "openai": "^4.71.1"
+  },
+  "name": "a04-using-3rd-party-apis-yawdankwa",
+  "version": "1.0.0",
+  "description": "Create a client-side web application that employs two or more public APIs asynchronously.",
+  "main": "mmv.js",
+  "scripts": {
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

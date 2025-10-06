@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Match My Vibe</title>
+    <link rel="stylesheet" href="mmv.css">
+
+</head>
+<body>
+    <nav>
+        <ul>
+            <img class="logo" src="./logo.png" alt="Website Logo">
+        </ul>
+    </nav>
+    <div id="app">
+        <h1>MATCH MY VIBE</h1>
+        <p id="app-description"> Searching for compatability? Let the music bring you closer.<p>
+
+        <div id="artist-selection">
+            <div class="artist-section">
+                <div class="artist-box" id="artistBox1">
+                    <p>Your Artist</p>
+                </div>
+
+                <input id="artist1-input" type="text" placeholder="Enter artist name" />
+                <button id="artist1-search">+</button>
+            </div>
+            <div class="artist-section">
+                <div class="artist-box" id="artistBox2">
+                    <p>Their Artist</p>
+                </div>
+                <input id="artist2-input" type="text" placeholder="Enter artist name" />
+                <button id="artist2-search">+</button>
+            </div>
+        </div>
+        <button id="blendButton">Blend</button>
+
+        <div id="recommendations-display">
+            <h2>Recommended Songs</h2>
+            <div id="recommendations-list" class="recommendations-carousel"></div>
+        </div>
+
+        <button id="summaryButton">Artist's Info</button>
+        <div id="summary_display">
+
+        </div>
+
+    </div>
+    <script type="module" src="mmv_view.js"></script>
+    <script type="module" src="mmv_controller.js"></script>
+    <script type="module" src="mmv_model.js"></script>
+    <script type="module" src="mmv.js"></script>
+</body>
+</html>
